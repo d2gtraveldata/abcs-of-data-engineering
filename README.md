@@ -10,10 +10,13 @@ copy it instead of typing it from the page.
 
 ## How to use it
 
-- **In Databricks (recommended):** add this repository as a Git folder (Chapter 1, Step 4e).
-  Treat it as read-only: open a file, copy what you need into your own files, and click
-  **Pull** before each new chapter to get updates and fixes.
-- **In a browser:** open any file on GitHub and copy it.
+1. Open the chapter folder and the file the book names (for example `chapter01/c01_s03_first_catalog.sql`).
+2. Click **Copy raw file** (the two overlapping squares above the code) to copy the whole file.
+3. Paste it into a file with the same name in your own chapter folder in Databricks, run it, then commit and push.
+
+Notebooks are stored as Databricks source files (`.py`): each block between `# COMMAND ----------`
+lines is one cell. Copy one cell at a time, or save the file and use **Import** in Databricks to get
+the whole notebook.
 
 Your own work goes in your own repository (`d2gtravel-lakehouse`, created in Chapter 1, Step 4a),
 never in this one.
@@ -30,5 +33,5 @@ including Databricks Free Edition.
 
 ## Found a mistake?
 
-Open an **Issue** on this repository with the chapter and step number. Fixes land here first,
-so a **Pull** in your Git folder brings them to you.
+Open an **Issue** on this repository with the chapter and step number. Fixes land here first, so if
+something in the book doesn't work, check the file here.
